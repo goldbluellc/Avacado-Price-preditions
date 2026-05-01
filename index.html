@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Will You Be My Valentine?</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+    <div class="container">
+        <div class="hearts">
+            <span class="heart">❤️</span>
+            <span class="heart">💕</span>
+            <span class="heart">💖</span>
+        </div>
+
+        <div class="message-box">
+            <h1 class="title">Onye nwe m Gift</h1>
+            <p class="subtitle">My Love, My Everything</p>
+            
+            <div class="main-message">
+                <p class="proposal">Will you be my Valentine?</p>
+                <p class="subtitle-text">I want to spend all my days with you...</p>
+            </div>
+
+            <div class="buttons">
+                <button class="btn yes-btn" onclick="acceptProposal()">YES! 💕</button>
+                <button class="btn no-btn" id="noBtn" onclick="moveButton()">No</button>
+            </div>
+
+            <div class="footer-text">
+                <p id="message" style="display: none;">I knew you'd say yes! 🎉</p>
+            </div>
+        </div>
+
+        <div class="floating-hearts">
+            <div class="float-heart">❤️</div>
+            <div class="float-heart">💕</div>
+            <div class="float-heart">💖</div>
+            <div class="float-heart">❤️</div>
+        </div>
+    </div>
+
+    <script src="{{ url_for('static', filename='script.js') }}"></script>
+</body>
+</html>
